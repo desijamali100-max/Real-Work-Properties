@@ -1,0 +1,6 @@
+{
+  "name": "DreamHome Real Estate",
+  "description": "Trusted real estate advisory and residential property showcase featuring modern homes, luxury villas, and contemporary apartments across Lahore, Karachi, and Islamabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
